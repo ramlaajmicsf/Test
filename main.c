@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    printf("Bonjour <3");
+    printf("Bonjour GitHUB");
     printf("Groupe CSF\n");
     return 0;
 }
