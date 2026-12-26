@@ -2,7 +2,7 @@
 
 int main() {
     printf("Bonjour GitHUB");
-    printf("Groupe CSF\n");
+    printf("CSF\n");
     return 0;
 }
 
